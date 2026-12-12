@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>صيدلية الحكماء - حي الجمهوري</title>
+  <meta name="description" content="صيدلية الحكماء في حي الجمهوري: أدوية ومستلزمات صحية وعناية للعائلة.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="شعار صيدلية الحكماء">
+        <span>صيدلية الحكماء</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navList">القائمة</button>
+      <nav aria-label="القائمة الرئيسية">
+        <ul class="nav-list" id="navList">
+          <li><a href="index.html" aria-current="page">الرئيسية</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="status" id="openStatus">ساعات العمل أدناه</p>
+          <h1>صيدلية الحكماء</h1>
+          <p>صيدلية حيّك في الجمهوري. دواؤك ومستلزمات عائلتك في مكان واحد قريب منك.</p>
+          <div class="btn-row">
+            <a class="btn btn-amber" href="tel:07843366535">اتصل الآن</a>
+            <a class="btn btn-line" href="about.html">تعرّف علينا</a>
+          </div>
+        </div>
+        <img class="hero-img" src="images/hero.svg" alt="رسم لواجهة صيدلية الحكماء بمظلة مخططة وصليب أخضر ورفوف أدوية" width="480" height="400">
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 id="services-title">ماذا تجد عندنا</h2>
+        <ul class="service-list">
+          <li>
+            <h3>الأدوية والوصفات</h3>
+            <p>صرف الأدوية والوصفات الطبية مع توضيح طريقة الاستعمال.</p>
+          </li>
+          <li>
+            <h3>الأم والطفل</h3>
+            <p>حليب ومستلزمات الأطفال ومنتجات العناية بالأم.</p>
+          </li>
+          <li>
+            <h3>العناية والتجميل</h3>
+            <p>منتجات العناية بالبشرة والشعر والجسم.</p>
+          </li>
+          <li>
+            <h3>المستلزمات الطبية</h3>
+            <p>ضمادات وأجهزة منزلية بسيطة وفيتامينات ومكملات غذائية.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-tint" aria-labelledby="hours-title">
+      <div class="wrap">
+        <h2 id="hours-title">ساعات العمل</h2>
+        <div class="table-wrap">
+          <table id="hoursTable">
+            <caption>أوقات فتح الصيدلية خلال الأسبوع</caption>
+            <thead>
+              <tr><th scope="col">اليوم</th><th scope="col">من</th><th scope="col">إلى</th></tr>
+            </thead>
+            <tbody>
+              <tr data-day="6" data-open="9" data-close="23"><td>السبت</td><td>9:00 صباحاً</td><td>11:00 مساءً</td></tr>
+              <tr data-day="0" data-open="9" data-close="23"><td>الأحد</td><td>9:00 صباحاً</td><td>11:00 مساءً</td></tr>
+              <tr data-day="1" data-open="9" data-close="23"><td>الاثنين</td><td>9:00 صباحاً</td><td>11:00 مساءً</td></tr>
+              <tr data-day="2" data-open="9" data-close="23"><td>الثلاثاء</td><td>9:00 صباحاً</td><td>11:00 مساءً</td></tr>
+              <tr data-day="3" data-open="9" data-close="23"><td>الأربعاء</td><td>9:00 صباحاً</td><td>11:00 مساءً</td></tr>
+              <tr data-day="4" data-open="9" data-close="23"><td>الخميس</td><td>9:00 صباحاً</td><td>11:00 مساءً</td></tr>
+              <tr data-day="5" data-open="14" data-close="23"><td>الجمعة</td><td>2:00 مساءً</td><td>11:00 مساءً</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cta-title">
+      <div class="wrap">
+        <h2 id="cta-title">عندك سؤال عن دواء؟</h2>
+        <p>اتصل بنا أو أرسل رسالة وسنرد عليك.</p>
+        <a class="btn btn-pine" href="contact.html">تواصل معنا</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>صيدلية الحكماء - حي الجمهوري</p>
+      <p>هاتف: <a href="tel:07843366535">07843366535</a></p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
